@@ -38,11 +38,11 @@ Challenge: Visualizing messy age data.
 Solution: Created customized Age Groups using DAX and Power BI grouping features to turn scattered individual ages into meaningful demographic blocks (e.g., "Seniors," "Young Professionals").
 
 🚀 How to Run
-Clone the repo: git clone https://github.com/yourusername/retail-pipeline.git
+Clone the repo: git clone https://github.com/dennyirfanp/WeeklyTransactionDataPipeline.git
 
 Env Variables: Create a .env file with your NeonDB credentials.
 
-Start Pipeline: Run docker-compose up -d.
+Start Pipeline: Run docker compose --profile airflow up -d
 
 Monitor: Access Airflow at localhost:8080 to trigger the DAG.
 
